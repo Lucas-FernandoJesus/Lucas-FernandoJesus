@@ -57,4 +57,4 @@
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/lucas-fernando-jesus) · lucasfernandojesus2@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/lucas-fernando-jesus) · Lucas_Fernando-Jesus@proton.me
