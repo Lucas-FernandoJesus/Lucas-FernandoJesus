@@ -8,6 +8,10 @@ import re
 import sys
 
 LIMIT = 3
+# Used when a repository has no "About" description on GitHub.
+FALLBACK = {
+    "diario-treino-app": "Free offline Android app to log gym workouts",
+}
 START, END = "<!-- RECENT:START -->", "<!-- RECENT:END -->"
 
 repos_path, readme_path = sys.argv[1], sys.argv[2]
@@ -23,7 +27,7 @@ repos.sort(key=lambda r: r["pushed_at"], reverse=True)
 
 rows = ["| Project | What it is | Last update |", "|---|---|---|"]
 for r in repos[:LIMIT]:
-    desc = (r["description"] or "").replace("|", "·").strip()
+    desc = (r["description"] or FALLBACK.get(r["name"], "")).replace("|", "·").strip()
     desc = desc.split(" · ")[0] if desc else "—"
     rows.append(f"| [{r['name']}]({r['html_url']}) | {desc} | {r['pushed_at'][:10]} |")
 
