@@ -29,7 +29,7 @@
 <!-- RECENT:START -->
 | Project | What it is | Last update |
 |---|---|---|
-| [EstudandoReact](https://github.com/Lucas-FernandoJesus/EstudandoReact) | My web development learning journal: from JavaScript fundamentals to React and full stack | 2026-12-20 |
+| [fullstack-journey](https://github.com/Lucas-FernandoJesus/fullstack-journey) | My web development learning journal: from JavaScript fundamentals to React and full stack | 2026-12-21 |
 | [diario-treino-app](https://github.com/Lucas-FernandoJesus/diario-treino-app) | Free offline Android app to log gym workouts | 2026-12-10 |
 | [Ritmo](https://github.com/Lucas-FernandoJesus/Ritmo) | Offline-first PWA to plan routine, training and personal finance | 2026-12-06 |
 <!-- RECENT:END -->
